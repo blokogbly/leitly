@@ -1,3 +1,5 @@
+![Leitly-Logo](bilder/logo.png)
+
 # Leitly
 
 Leitly hilft Bestattern, kurzfristig Unterstützung zu finden. Fehlen für eine Trauerfeier Träger, schickt Leitly eine Anfrage aufs Handy – wer Zeit hat, sagt zu.
