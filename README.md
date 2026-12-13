@@ -1,4 +1,4 @@
-![Leitly-Logo]([bilder/logo.png](https://blokogbly.de/wp-content/uploads/2026/11/leitly-icon-dunkel-512.png)
+![Leitly-Logo]([https://blokogbly.de/wp-content/uploads/…/leitly-logo.png](https://blokogbly.de/wp-content/uploads/2026/11/leitly-icon-dunkel-512.png))
 
 # Leitly
 
