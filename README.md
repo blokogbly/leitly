@@ -14,8 +14,5 @@ Leitly hilft Bestattern, kurzfristig Unterstützung zu finden. Fehlen für eine 
 - Erster Prototyp mit FlutterFlow gebaut
 - Entscheidung: Weiterentwicklung mit eigenen Werkzeugen statt FlutterFlow
 
-## Stand
-Entwurf (0.1). Als Nächstes: Gespräche mit Bestattern, um die Idee zu prüfen.
-
 ## Von
 Blok og Bly – Ideen aus meinem Kopf, gespitzt mit KI.
