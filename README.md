@@ -16,3 +16,5 @@ Leitly hilft Bestattern, kurzfristig Unterstützung zu finden. Fehlen für eine 
 
 ## Von
 Blok og Bly – Ideen aus meinem Kopf, gespitzt mit KI.
+
+<img width="1600" height="900" alt="leitly-cover-16x9" src="https://github.com/user-attachments/assets/ad2286d9-78d0-4504-9f65-2a983fbe4ea8" />
